@@ -59,7 +59,7 @@ function renderAuthorCard(post) {
       <div class="author-card__avatar">${post.author.charAt(0)}</div>
       <div>
         <div class="author-card__name">Written by ${post.author}</div>
-        <p class="author-card__bio">Tech writer and remote work enthusiast. I test gear so you don't waste money on the wrong keyboard — or the wrong standing desk. Found something broken? Email <a href="mailto:bettiemccumber@gmail.com">bettiemccumber@gmail.com</a>.</p>
+        <p class="author-card__bio">Tech writer and remote work enthusiast. I test gear so you don't waste money on the wrong keyboard — or the wrong standing desk. Found something broken? Email <a href="mailto:wxu70733@gmail.com">wxu70733@gmail.com</a> (backup: <a href="mailto:bettiemccumber@gmail.com">bettiemccumber@gmail.com</a>).</p>
       </div>
     </div>
   `;
