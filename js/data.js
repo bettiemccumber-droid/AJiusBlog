@@ -993,6 +993,19 @@ const BLOG_POSTS = [
     excerpt: "My cousin missed a festival presale by maybe forty seconds. Same week our group chat picked a Spanish Super Cup final and started arguing about flights. I used Ticombo for both hunts instead of random resale links from strangers.",
     keywords: ["Ticombo", "concert tickets", "festival tickets", "sports tickets", "ticombo.com", "US"],
     relatedProducts: []
+  },
+  {
+    id: 77,
+    slug: "nenmatsu-nenshi-reito-honkaku-osechi-tabetemita",
+    title: "年末年始の食卓を彩る。冷凍で届く本格おせちを実際に食べてみた",
+    category: "Product Review",
+    date: "2026-11-27",
+    readTime: 11,
+    author: "Alex Jius",
+    image: "images/skynet/osechi-jubako-01.jpg",
+    excerpt: "大晦日の台所で火を止められない年を、もう増やしたくなかった。冷凍で届く本格おせちを実際に解凍して食卓に並べた記録です。",
+    keywords: ["おせち", "冷凍おせち", "年末年始", "匠本舗", "skynet-c.jp", "通販"],
+    relatedProducts: []
   }
 ];
 

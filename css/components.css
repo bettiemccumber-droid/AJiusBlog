@@ -1055,6 +1055,42 @@
   background: var(--color-primary-light);
 }
 
+/* ===== PR / Ad disclosure (affiliate & sponsored posts) ===== */
+.article-pr-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 var(--space-lg);
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-alt);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+.article-pr-label__mark {
+  display: inline-block;
+  padding: 0.1rem 0.4rem;
+  border-radius: 2px;
+  background: #111827;
+  color: #fff;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+}
+
+.article-pr-note {
+  margin: 0 0 var(--space-xl);
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--color-border);
+  background: var(--color-bg-alt);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-relaxed);
+}
+
 /* ===== Soft ad callout (in-article, not banner) ===== */
 .article-soft-ad {
   margin-block: var(--space-xl);

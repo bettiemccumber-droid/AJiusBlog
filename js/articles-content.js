@@ -3457,5 +3457,80 @@ const ARTICLE_CONTENTS = {
 
     <h3>Look up the event first</h3>
     <p>Search the festival or match on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=c214EDCi05a1ukFquX6y6iRohkTHaY8klReW3_bqQ3vqP75Rn1bMzH7JbKbQ3hOFcf2_bTUUlEHC4EPfi_bZ7pdFfDYpARGhKWqxXKUmg_c_c&new=https%3A%2F%2Fwww.ticombo.com" class="link--affiliate" target="_blank" rel="noopener sponsored">Ticombo</a>, read a few listings, then talk to your group before the flight price jumps. That was the whole November for us.</p>
+  `,
+
+  "nenmatsu-nenshi-reito-honkaku-osechi-tabetemita": `
+    <div class="article-pr-label" role="note"><span class="article-pr-label__mark">PR</span> 広告を含みます</div>
+    <p class="article-pr-note">この記事は提携リンクを含むプロモーションです。注文や配送条件は必ず <a href="https://www.linkbux.com/track/65ddhZMiC0X1zf6Imed0Q3ZvVHywNs88xIVxShX4G6I_brO6YXFLSYXJLaRaVBgCqbWUnUwn1mR4_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" class="link--affiliate" target="_blank" rel="noopener sponsored">公式サイト（skynet-c.jp）</a> でご確認ください。</p>
+
+    <p>去年の大晦日、私はまな板の前で時計を見ていた。煮物の火加減、酢の物の切り方、そして「明日の朝、黒豆はちゃんと色が出ているか」——そういう小さな不安が、年末の台所をずっと占領していた。</p>
+    <p>家族はリビングで紅白を見ているのに、私だけキッチンと往復する。きれいごとではなく、ただ疲れていた。だから今年は、最初から方針を決めた。<strong>火を全部自分で背負わない</strong>。本格的なおせちを、冷凍で届く形で一度きちんと試してみよう、と。</p>
+    <p>たどり着いたのが、スカイネットが運営するおせち通販の <a href="https://www.linkbux.com/track/65ddhZMiC0X1zf6Imed0Q3ZvVHywNs88xIVxShX4G6I_brO6YXFLSYXJLaRaVBgCqbWUnUwn1mR4_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" class="link--affiliate" target="_blank" rel="noopener sponsored">匠本舗（skynet-c.jp）</a> だった。料亭や割烹の監修ラインが並び、冷蔵で届く重もあれば、冷凍で届くおせちもある。今回はタイトルどおり、<a href="https://www.linkbux.com/track/65ddhZMiC0X1zf6Imed0Q3ZvVHywNs88xIVxShX4G6I_brO6YXFLSYXJLaRaVBgCqbWUnUwn1mR4_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" class="link--affiliate" target="_blank" rel="noopener sponsored">冷凍で届く本格おせち</a>を中心に、実際に解凍して食卓へ出した記録を書く。</p>
+
+    <figure>
+      <img src="images/skynet/osechi-jubako-01.jpg" alt="三段のおせち重箱が並ぶ年末の食卓イメージ">
+      <figcaption>重を開けた瞬間の色の多さが、まず「正月が来た」と体に伝える。</figcaption>
+    </figure>
+
+    <h2>なぜ「冷凍で届く」を選んだか</h2>
+    <p>冷蔵のおせちは届いたら冷蔵庫へ入れて出すだけ、という手軽さがある。一方で我が家は、年末に帰省や買い物の予定がずれやすく、受け取り日をピンポイントで固定しにくい年だった。冷凍なら、届いたあとに家庭のペースで解凍タイミングを合わせやすい——そう読んで、商品ページで「冷凍」表記を確認してから注文した。</p>
+    <p><a href="https://www.linkbux.com/track/65ddhZMiC0X1zf6Imed0Q3ZvVHywNs88xIVxShX4G6I_brO6YXFLSYXJLaRaVBgCqbWUnUwn1mR4_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" class="link--affiliate" target="_blank" rel="noopener sponsored">匠本舗の公式サイト</a>では、冷蔵のお届け案内と、冷凍おせちの早受け取り・通常便の案内が分かれて書かれている。ここを読み飛ばすと、イメージと違う状態で届くことがある。私は注文前に、人数・品数・お届け形態の三点だけ紙にメモしてからカートを開いた。</p>
+
+    <aside class="article-soft-ad">
+      <div class="article-soft-ad__label">注文前の自分用チェック</div>
+      <p>何人前か、重の段数か、冷蔵か冷凍か。<a href="https://www.linkbux.com/track/65ddhZMiC0X1zf6Imed0Q3ZvVHywNs88xIVxShX4G6I_brO6YXFLSYXJLaRaVBgCqbWUnUwn1mR4_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" class="link--affiliate" target="_blank" rel="noopener sponsored">商品ページ</a>の表記を一度声に出して読むと、あとで「思っていたのと違う」が減る。</p>
+    </aside>
+
+    <h2>届いてから、解凍までの時間の使い方</h2>
+    <p>段ボールを開けた夜は、正直まだ気持ちが落ち着かなかった。冷凍だから中身は見えない。年末のキッチンに、重そうな箱が鎮座しているだけ。説明どおりに冷凍庫へ移し、食べる前日の夜に冷蔵庫へ移して解凍した。</p>
+    <p>ここが一番「人の手」が残る工程だと思う。完全放置ではなく、冷蔵庫の空き、食べる時間、家族の集合時刻を逆算する。それでも、煮物を何時間も見守るのとは負荷が違う。私は解凍中に、お雑煮の出汁と黒豆以外はほぼ手放せた。</p>
+
+    <figure>
+      <img src="images/skynet/osechi-jubako-02.jpg" alt="海の幸とローストビーフが並ぶおせちの三段重を上から見た写真">
+      <figcaption>海の幸と肉料理が同じ重に並ぶと、世代の好みが分かれにくい。</figcaption>
+    </figure>
+
+    <h2>蓋を開けたときの第一印象</h2>
+    <p>重の蓋を開けた瞬間、色が先に来る。海老の赤、黒豆の艶、卵焼きの黄色、焼き物の焦げ目。写真で見るのと実物では、影の落ち方が少し違う。でも「カタログのまま並べただけ」の安っぽさではなく、きちんと段ごとに役割がある感じだった。</p>
+    <p>海の幸が多い段、煮しめ寄りの段、洋風寄りの段——家族が「私はここから」と箸を伸ばす様子を見て、選んでよかったと思った。手作りだと、どうしても得意な味に偏る。通販の本格おせちは、その偏りを少し外してくれる。</p>
+    <p>味の話をすると、冷凍だったからこその不安はあった。解凍後に水っぽくなっていないか、魚介の食感が落ちていないか。実際は、冷たいまま出す品と、少し温めて出す品を分けるだけで印象が変わる。重のまま全部を一気に室温放置するより、<a href="https://www.linkbux.com/track/65ddhZMiC0X1zf6Imed0Q3ZvVHywNs88xIVxShX4G6I_brO6YXFLSYXJLaRaVBgCqbWUnUwn1mR4_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" class="link--affiliate" target="_blank" rel="noopener sponsored">商品に付く案内</a>を見ながら段ごとに扱う方が安全だ。</p>
+
+    <figure>
+      <img src="images/skynet/osechi-long-box.jpg" alt="黒塗りのお重に伊勢海老と貝が盛られたおせち">
+      <figcaption>黒塗りの重は、白いご飯と並ぶだけで食卓の空気が変わる。</figcaption>
+    </figure>
+
+    <h2>食卓に並べて感じたこと</h2>
+    <p>正月の朝、重を卓に並べてから味噌汁を温めた。いつもなら、並べる前に手が油だらけになっている。今年は写真を一枚撮る余裕があった。母が「これでいいよ」と言ったのが、いちばん効いた褒め言葉だった。</p>
+    <p>もちろん、全部を通販に任せる必要はない。うちでは数の子の盛り方だけ手を加え、柑橘を添えた。手作りの余白を残すと、逆に通販のおせちが主役として立つ。完璧な再現より、<strong>食卓の空気を整える</strong>ことが目的だった。</p>
+
+    <aside class="article-soft-ad">
+      <div class="article-soft-ad__label">人数で迷うとき</div>
+      <p>少人数なら二段、親族が集まるなら三段以上を先に見る。<a href="https://www.linkbux.com/track/65ddhZMiC0X1zf6Imed0Q3ZvVHywNs88xIVxShX4G6I_brO6YXFLSYXJLaRaVBgCqbWUnUwn1mR4_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" class="link--affiliate" target="_blank" rel="noopener sponsored">匠本舗の一覧</a>は人数と品数の幅が広いので、価格だけより「何人前表示か」で絞ると失敗しにくい。</p>
+    </aside>
+
+    <h2>公式サイトの見方（私のやり方）</h2>
+    <p><a href="https://www.linkbux.com/track/65ddhZMiC0X1zf6Imed0Q3ZvVHywNs88xIVxShX4G6I_brO6YXFLSYXJLaRaVBgCqbWUnUwn1mR4_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" class="link--affiliate" target="_blank" rel="noopener sponsored">skynet-c.jp</a> を開いたら、まずおせちカテゴリで冷蔵／冷凍の違いとお届け日の案内を読む。次に、写真だけで決めず、品目数と想定人数を照合する。会員向けのポイントがある場合は、現金還元ではなくポイントとして次回利用できる仕組みなので、表示どおりに扱う。</p>
+    <p>早割や受付状況は時期で変わる。私は 11 月末に改めて価格と在庫を確認してから確定した。年末は人気の重から先に枠が埋まるので、「あとでゆっくり」より「条件が合うものを先に押さえる」方が精神的に楽だった。</p>
+
+    <figure>
+      <img src="images/skynet/osechi-kyoto.jpg" alt="桜の枝と漆器が添えられた三段のおせち">
+      <figcaption>盛り付けの色数が多い重ほど、箸が進む順番が自然に分かれる。</figcaption>
+    </figure>
+
+    <h2>向いている人、向かない人</h2>
+    <p>向いているのは、年末の調理時間を削りたい人、帰省や来客で火の番が難しい人、でも食卓だけはきちんとしたい人。<a href="https://www.linkbux.com/track/65ddhZMiC0X1zf6Imed0Q3ZvVHywNs88xIVxShX4G6I_brO6YXFLSYXJLaRaVBgCqbWUnUwn1mR4_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" class="link--affiliate" target="_blank" rel="noopener sponsored">冷凍のおせち</a>は、解凍の逆算ができる家庭とかみ合う。</p>
+    <p>向かないのは、すべての品を自分の味付けで管理したい人、受け取り日や解凍計画を一切立てたくない人。また、商品によって冷蔵届きと冷凍届きが違うので、ページを読まずに「通販おせち＝全部同じ」と思い込むとすれ違う。</p>
+
+    <figure>
+      <img src="images/skynet/osechi-multi-tier.jpg" alt="複数段に分かれたおせちが食卓に広がる様子">
+      <figcaption>段が増えるほど写真映えもする。人数と冷蔵庫の空きを先に測ること。</figcaption>
+    </figure>
+
+    <blockquote>おせちは「勝った料理」より、「家族が同じ卓に座れた時間」の方が長く残る。火を少し降ろしても、正月はちゃんと来る。</blockquote>
+
+    <h2>今年もう一度選ぶなら</h2>
+    <p>私はまた <a href="https://www.linkbux.com/track/65ddhZMiC0X1zf6Imed0Q3ZvVHywNs88xIVxShX4G6I_brO6YXFLSYXJLaRaVBgCqbWUnUwn1mR4_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" class="link--affiliate" target="_blank" rel="noopener sponsored">匠本舗で冷凍のおせち</a>を候補に入れる。理由は味の採点表ではなく、大晦日の夜にリビングへ戻れたからだ。重を開けたときの色、箸が進む音、洗い物が少ない朝——そういう小さな回収が、年末の疲れに効く。</p>
+    <p>迷っているなら、まずは <a href="https://www.linkbux.com/track/65ddhZMiC0X1zf6Imed0Q3ZvVHywNs88xIVxShX4G6I_brO6YXFLSYXJLaRaVBgCqbWUnUwn1mR4_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" class="link--affiliate" target="_blank" rel="noopener sponsored">公式の商品一覧</a>で人数とお届け形態を照合してほしい。写真の豪華さより、家庭のスケジュールに合うかどうか。そこが決まれば、年末年始の食卓は、もう半分整っている。</p>
   `
 };
